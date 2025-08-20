@@ -1,0 +1,47 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+#folders
+/build/*
+
+#exceptions
+!/tools/premake/*
+!data/Models/cube/cube.obj
+!data/Models/cube/wheelchair.obj
+!data/Models/Alduin/Alduin.obj
+!data/Models/Miku/*.obj
+!data/Models/Pikachu/*.obj
+!data/Models/Portal/*.obj
+!data/Models/Table/*.obj
+!data/Models/UFO/*.obj
+!data/Models/Volcano/*.obj
